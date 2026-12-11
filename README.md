@@ -54,7 +54,7 @@ Y aunque yo no pueda explotarlo todo, es una gran oportunidad de mejorar como pr
 
 [Python_00](actividades%201%C2%BA%20trimestre/Python/python_00.zip)
 
-[Python_01]
+[Python_01](actividades%201%C2%BA%20trimestre/Python/python_01.zip)
 
 [Python_02](actividades%201%C2%BA%20trimestre/Python/python_02.zip)
 
